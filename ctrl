@@ -11,14 +11,14 @@ help() {
 	cat << EOF
 用法: ./ctrl [选项]
 可用选项:
-	init			初始化容器部署文件(端口转发), 没有执行 private 之前
-	init private	初始化容器部署文件(nginx 代理)
-	init public		还原容器部署文件为(端口转发)
-	save			备份容器的数据卷(备份在 backup/<数据卷名称>.tar.gz)
-	save <备份名称>	备份容器的数据卷(备份在 backup/<备份名称>.tar.gz)
-	load			还原备份容器的数据卷(备份在 backup/<数据卷名称>.tar.gz)
-	load <备份名称>	还原备份容器的数据卷(备份在 backup/<备份名称>.tar.gz)
-	sql				连接 postgres, 进行 sql 指令
+    init            初始化容器部署文件(端口转发), 没有执行 private 之前
+    init private    初始化容器部署文件(nginx 代理)
+    init public     还原容器部署文件为(端口转发)
+    save            备份容器的数据卷(备份在 backup/<数据卷名称>.tar.gz)
+    save <备份名称>  备份容器的数据卷(备份在 backup/<备份名称>.tar.gz)
+    load            还原备份容器的数据卷(备份在 backup/<数据卷名称>.tar.gz)
+    load <备份名称>  还原备份容器的数据卷(备份在 backup/<备份名称>.tar.gz)
+    sql             连接 postgres, 进行 sql 指令
 EOF
 }
 
